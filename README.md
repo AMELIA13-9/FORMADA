@@ -31,7 +31,7 @@ Data kegiatan memakai berkas JavaScript (`data/kegiatan.js`), bukan JSON yang di
 | `detail.html?id=...` | Satu halaman untuk semua kegiatan, tombol kembali, kegiatan terkait |
 | `galeri.html` | 8 foto, grid responsif, lightbox buatan sendiri |
 | `fitur.html` | Tantangan Aksi Hijau Harian (hasil di localStorage) |
-| `kontak.html` | Formulir bervalidasi, pesan tersimpan, profil tim, tautan repo |
+| `kontak.html` | Formulir bervalidasi, pesan tersimpan, profil tim |
 
 ## Struktur folder
 
@@ -65,11 +65,3 @@ formada/
 | --- | --- |
 | Amelia Listifani | Desain visual dan CSS, halaman Beranda, Tentang, Galeri (lightbox), README, pengambilan foto |
 | Laras Soviani | Data kegiatan, JavaScript Katalog dan Detail, Fitur Interaktif, halaman Kontak (validasi dan localStorage) |
-
-## Hal yang perlu dilengkapi tim
-
-- Ganti isi wawancara di `tentang.html` dengan hasil wawancara asli dengan ketua.
-- Lengkapi alamat sekretariat di `tentang.html` dan nama lokasi di `data/kegiatan.js`.
-- Isi tautan repositori di `data/kegiatan.js` (`tautanRepo`).
-- Tiga foto galeri terakhir (`detail-06` sampai `detail-08`) adalah potongan detail dari foto yang ada. Ganti dengan foto baru bila tersedia.
-- Pembagian anggaran per kegiatan di `data/kegiatan.js` adalah rencana awal yang totalnya Rp1.000.000. Sesuaikan dengan pengeluaran sebenarnya.

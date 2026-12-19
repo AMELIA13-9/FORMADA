@@ -173,8 +173,6 @@
         bagian,
       ]));
     });
-    const tautanRepo = document.getElementById("tautan-repo");
-    tautanRepo.href = DATA_PROFIL.tautanRepo;
     aktifkanMuncul(tempat);
   }
 

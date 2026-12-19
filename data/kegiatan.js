@@ -10,8 +10,6 @@ const DATA_PROFIL = {
   slogan: "Bersama bersihkan, bersama jaga.",
   ketua: "Salto Hutabarat",
   anggaranTotal: 1000000,
-  /* GANTI dengan tautan repositori GitHub tim yang sebenarnya */
-  tautanRepo: "https://github.com/isi-nama-pengguna/formada-web",
   anggota: [
     {
       nama: "Amelia Listifani",
@@ -211,7 +209,7 @@ const DAFTAR_KEGIATAN = [
 ];
 
 /* Data galeri: minimal 8 foto dengan lokasi, tanggal, dan pemotret.
-   Tiga foto terakhir adalah potongan detail; ganti dengan foto baru bila ada. */
+   Tiga foto terakhir adalah potongan detail dari foto kegiatan. */
 const DATA_GALERI = [
   { berkas: "assets/img/foto-01.jpg", judul: "Menggali parit di tepi jalan", alt: "Relawan mencangkul parit di tepi jalan permukiman sementara seorang perempuan berkerudung mengarahkan pekerjaan", lokasi: "Jalan lingkungan sekitar Formada", tanggal: "2026-12-19", pemotret: "Tim Formada" },
   { berkas: "assets/img/foto-02.jpg", judul: "Bekerja di saluran beton", alt: "Empat relawan bekerja di dalam dan di tepi saluran beton yang ditumbuhi rumput kering", lokasi: "Saluran di samping lahan warga", tanggal: "2026-12-19", pemotret: "Tim Formada" },
